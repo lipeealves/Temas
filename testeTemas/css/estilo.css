@@ -1,0 +1,100 @@
+* {
+    --fontWeb: "Montserrat", sans-serif;
+}
+
+.light-theme {
+    --bgColor: #ffffff;
+    --textColor: #020202;
+    --buttonBorder: #020202;
+    --buttonHoverBg: #020202;
+    --buttonHoverColor: #ffffff;
+    --buttonShadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+}
+
+.dark-theme {
+    --bgColor: #020202;
+    --textColor: #ffffff;
+    --buttonBorder: #ffffff;
+    --buttonHoverBg: #ffffff;
+    --buttonHoverColor: #020202;
+    --buttonShadow: rgba(255, 255, 255, 0.15) 0px 20px 30px -10px;
+}
+
+.light-theme {
+    height: 850px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+    margin: 0 auto;
+    max-width: 1024px;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: var(--fontWeb);
+    background-color: var(--bgColor);
+    color: var(--textColor);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container h1{
+    font-size: 80px;
+}
+
+.container p {
+    font-size: 30px;
+    margin-top: -20px;
+}
+
+#btn-theme {
+    width: 350px;
+    height: 100px;
+    background-color: transparent;
+    border: 3px solid var(--buttonBorder);
+    border-radius: 50px;
+    color: var(--textColor);
+    font-size: 50px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+#btn-theme:hover {
+    background-color: var(--buttonHoverBg);
+    color: var(--buttonHoverColor);
+    cursor: pointer;
+    box-shadow: var(--buttonShadow);
+    transform: translateY(-2px);
+}
+
+
+.container {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.h1-header {
+    width: 90%;
+    margin-bottom: 0px;
+}
+
+.p-header {
+    width: 90%;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-self: flex-end;
+    text-align: center;
+}
+
+.p-footer {
+    font-size: 20px;
+    width: 100%;
+    margin-bottom: 0;
+}
